@@ -1,0 +1,48 @@
+.contact {
+  border-radius: clamp(1rem, 3vw, 3rem) clamp(1rem, 3vw, 3rem) 0 0;
+  box-shadow: 0 -1rem 3rem #0003;
+}
+.projects, .testimonials { position: relative; }
+.projects { background: #050505; }
+.contact { position: relative; }
+section[id] { scroll-margin-top: 5rem; }
+@media (prefers-reduced-motion: reduce) {
+  .hero-contact { transition: none; }
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  html.has-custom-cursor, html.has-custom-cursor :is(a, button:not(:disabled)) { cursor: none; }
+  .custom-cursor {
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 20px;
+    height: 20px;
+    border: 1px solid white;
+    border-radius: 50%;
+    background: #cf8dff70;
+    box-shadow: 0 0 16px #be78ed;
+    pointer-events: none;
+    opacity: 0;
+    transform: translate(-100px, -100px);
+    transition: opacity 150ms ease, width 180ms ease, height 180ms ease, background 180ms ease;
+    mix-blend-mode: difference;
+  }
+  .custom-cursor.is-visible { opacity: 1; }
+  .custom-cursor.is-hovering { width: 40px; height: 40px; background: #f2b6ffa0; }
+  .btn-pill:not(:disabled), .project-actions a {
+    transition: box-shadow 220ms ease, transform 220ms ease;
+  }
+  .btn-pill:not(:disabled):hover, .project-actions a:hover {
+    box-shadow: 0 0 1.8rem #b64aff99;
+    transform: translateY(-2px);
+  }
+}
+
+@media (max-width: 30rem) {
+  .site-header { padding-inline: 1rem; }
+  .contact h2 { font-size: clamp(2.75rem, 11vw, 3.75rem); overflow-wrap: anywhere; }
+  .testimonials-heading h2 { font-size: clamp(2.5rem, 10vw, 3.25rem); }
+  .service-row h3, .project-name { overflow-wrap: anywhere; }
+}

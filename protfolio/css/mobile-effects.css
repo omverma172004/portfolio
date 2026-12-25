@@ -1,0 +1,36 @@
+@media (max-width: 768px) {
+  #hero-canvas, #about-canvas, #testimonial-emoji {
+    visibility: hidden;
+  }
+
+  .hero-stage:has(#hero-canvas[data-ready="true"]) .hero-portrait {
+    opacity: 1;
+  }
+
+  .about::before, .about::after { position: absolute; pointer-events: none; }
+  .about::before {
+    content: "✦";
+    top: 8%;
+    left: 8%;
+    color: #e5e7f2;
+    font: 4rem/1 sans-serif;
+    text-shadow: 0 0 1rem #aaaacc99;
+  }
+  .about::after {
+    content: "";
+    right: 10%;
+    bottom: 10%;
+    width: 3.5rem;
+    aspect-ratio: 1;
+    border-radius: .5rem;
+    transform: rotate(20deg);
+    background: linear-gradient(135deg, #a8efff, #1774df 45%, #183b8e);
+    box-shadow: 0 0 1.5rem #286fe655;
+  }
+
+  #testimonial-emoji {
+    visibility: visible;
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 25%, #fff, #dba3fa 29%, #775493 68%, #271a37);
+  }
+}

@@ -1,0 +1,33 @@
+.contact {
+  position: relative; z-index: 1; min-height: 100svh; overflow: hidden;
+  border-radius: 40px 40px 0 0; background: #e7ecf0; color: #050505;
+  padding: clamp(4rem, 8vw, 8rem) clamp(1.25rem, 7vw, 7rem);
+}
+.contact-inner { position: relative; z-index: 1; display: grid; grid-template-columns: 1fr .9fr; align-items: center; gap: clamp(3rem,7vw,7rem); max-width: 80rem; margin-inline: auto; }
+.contact-copy h2 { font: 400 clamp(4rem,9vw,9rem)/.95 var(--font-display); letter-spacing: -.025em; }
+.contact-email-link { display: inline-block; margin-top: 2rem; color: #050505; font-weight: 700; overflow-wrap: anywhere; text-decoration: none; background: linear-gradient(#050505,#050505) left bottom / 100% 1px no-repeat; padding-bottom: .2rem; }
+.contact-form { display: grid; gap: 1rem; }
+.contact-field { position: relative; padding-top: 1rem; }
+.contact-form .contact-field input, .contact-form .contact-field textarea { display: block; width: 100%; max-width: none; border: 0; border-bottom: 1px solid #9da6ac; border-radius: 0; background: transparent; color: #050505; padding: 1rem 0 .5rem; font: inherit; outline: none; resize: vertical; }
+.contact-field label { position: absolute; left: 0; top: 2rem; margin: 0; font-weight: 500; color: #565f65; pointer-events: none; transform-origin: left top; }
+.contact-field :is(input,textarea):focus { border-bottom: 2px solid #050505; }
+.contact-field :is(input,textarea):focus + label, .contact-field :is(input,textarea):not(:placeholder-shown) + label { transform: translateY(-1rem) scale(.78); }
+.contact-field small { display: block; min-height: 1.2em; color: #a31732; font-size: .75rem; }
+.contact-send { width: 100%; margin-top: 1rem; border: 1px solid #7f6ebe; border-radius: 999px; background: transparent; color: #101018; font: 700 .85rem/1.2 var(--font-body); cursor: pointer; }
+.contact-send span { display: block; padding: 1rem; }
+#contact-status { color: #242538; margin: 0; }
+.contact-form-note { margin: 0; font-size: .8rem; color: #454d52; }
+#contact-art { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+@media (hover:hover) {
+  .contact-email-link:hover { background-size: 0 1px; }
+  .contact-send:hover { background: linear-gradient(110deg,#b82070,#782dbc,#254fbb); color: white; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .contact-field label { transition: transform .2s ease; }
+  .contact-email-link { transition: background-size .25s ease; }
+}
+@media (max-width: 48rem) {
+  .contact-inner { grid-template-columns: 1fr; }
+  .contact-copy h2 { font-size: clamp(3.5rem,14vw,6rem); }
+  #contact-art { display: none; }
+}

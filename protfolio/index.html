@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050505">
+  <title>MCA Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.29/dist/lenis.css">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/mobile-effects.css">
+  <link rel="stylesheet" href="./css/polish.css">
+  <link rel="stylesheet" href="./css/hero.css">
+  <link rel="stylesheet" href="./css/showcase.css">
+  <link rel="stylesheet" href="./css/testimonials.css">
+  <link rel="stylesheet" href="./css/footer.css">
+  <link rel="stylesheet" href="./css/contact.css">
+
+  <script type="importmap">
+    {
+      "imports": {
+        "gsap": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/index.js",
+        "gsap/ScrollTrigger": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/ScrollTrigger.js",
+        "lenis": "https://cdn.jsdelivr.net/npm/lenis@1.3.29/dist/lenis.mjs",
+        "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"
+      }
+    }
+  </script>
+  <script type="module" src="./js/main.js"></script>
+</head>
+<body>
+  <dialog class="preloader" aria-label="Loading portfolio">
+    <div class="preloader-panel">
+      <div class="preloader-status">
+        <span>Loading portfolio</span>
+        <span class="preloader-number" aria-hidden="true"><span id="load-count">0</span>%</span>
+      </div>
+      <div class="preloader-rail" aria-hidden="true"><span></span></div>
+    </div>
+  </dialog>
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="MCA Portfolio home">
+      <span class="brand-mark" aria-hidden="true">✳</span> MCA Portfolio
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="portfolio">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-stage">
+        <div class="hero-heading">
+          <div class="hero-echo echo-one" aria-hidden="true"><span class="hero-word">HI,</span> <span class="hero-word">I'M</span> <span class="hero-word">OM</span> <span class="hero-word">VERMA</span></div>
+          <div class="hero-echo echo-two" aria-hidden="true"><span class="hero-word">HI,</span> <span class="hero-word">I'M</span> <span class="hero-word">OM</span> <span class="hero-word">VERMA</span></div>
+          <h1 id="hero-title">HI, I'M OM VERMA</h1>
+        </div>
+        <div class="hero-face-scroll"><div class="hero-face-motion">
+          <img class="hero-portrait" src="./assets/images/me.png"
+               width="1254" height="1254" alt="Portrait of Om Verma" fetchpriority="high">
+        </div></div>
+      </div>
+      <div class="hero-bottom">
+        <p class="hero-intro">MCA STUDENT PASSIONATE ABOUT CRAFTING BOLD AND MEMORABLE PROJECTS <span aria-hidden="true">☺</span></p>
+        <a class="hero-contact-link" href="#contact"><span>CONTACT ME ↗</span></a>
+      </div>
+    </section>
+
+    <section class="showcase" aria-label="Technology and visual work">
+      <div class="logo-marquee" tabindex="0" aria-label="Technology logos">
+        <div class="logo-track">
+        <ul class="logo-list">
+          <li><img src="https://cdn.simpleicons.org/html5/ffffff" alt="" width="32" height="32" loading="lazy"><span>HTML</span></li>
+          <li><img src="https://cdn.simpleicons.org/css/ffffff" alt="" width="32" height="32" loading="lazy"><span>CSS</span></li>
+          <li><img src="https://cdn.simpleicons.org/javascript/ffffff" alt="" width="32" height="32" loading="lazy"><span>JavaScript</span></li>
+          <li><img src="https://cdn.simpleicons.org/php/ffffff" alt="" width="32" height="32" loading="lazy"><span>PHP</span></li>
+          <li><img src="https://cdn.simpleicons.org/mysql/ffffff" alt="" width="32" height="32" loading="lazy"><span>MySQL</span></li>
+          <li><img src="https://cdn.simpleicons.org/threedotjs/ffffff" alt="" width="32" height="32" loading="lazy"><span>Three.js</span></li>
+          <li><img src="https://cdn.simpleicons.org/git/ffffff" alt="" width="32" height="32" loading="lazy"><span>Git</span></li>
+          <li><img src="https://cdn.simpleicons.org/github/ffffff" alt="" width="32" height="32" loading="lazy"><span>GitHub</span></li>
+        </ul>
+        <ul class="logo-list" aria-hidden="true">
+          <li><img src="https://cdn.simpleicons.org/html5/ffffff" alt="" width="32" height="32" loading="lazy"><span>HTML</span></li>
+          <li><img src="https://cdn.simpleicons.org/css/ffffff" alt="" width="32" height="32" loading="lazy"><span>CSS</span></li>
+          <li><img src="https://cdn.simpleicons.org/javascript/ffffff" alt="" width="32" height="32" loading="lazy"><span>JavaScript</span></li>
+          <li><img src="https://cdn.simpleicons.org/php/ffffff" alt="" width="32" height="32" loading="lazy"><span>PHP</span></li>
+          <li><img src="https://cdn.simpleicons.org/mysql/ffffff" alt="" width="32" height="32" loading="lazy"><span>MySQL</span></li>
+          <li><img src="https://cdn.simpleicons.org/threedotjs/ffffff" alt="" width="32" height="32" loading="lazy"><span>Three.js</span></li>
+          <li><img src="https://cdn.simpleicons.org/git/ffffff" alt="" width="32" height="32" loading="lazy"><span>Git</span></li>
+          <li><img src="https://cdn.simpleicons.org/github/ffffff" alt="" width="32" height="32" loading="lazy"><span>GitHub</span></li>
+        </ul>
+        </div>
+      </div>
+      <div class="collage" aria-label="Visual gallery">
+        <div class="collage-row">
+          <div class="collage-tile tile-1"><img src="./assets/images/collage/01.webp" alt="" width="600" height="450" loading="lazy" decoding="async"></div>
+          <div class="collage-tile tile-2"><img src="./assets/images/collage/02.webp" alt="" width="600" height="450" loading="lazy" decoding="async"></div>
+          <div class="collage-tile tile-3"><img src="./assets/images/collage/03.webp" alt="" width="600" height="450" loading="lazy" decoding="async"></div>
+          <div class="collage-tile tile-4"><img src="./assets/images/collage/04.webp" alt="" width="600" height="450" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="collage-row">
+          <div class="collage-tile tile-5"><img src="./assets/images/collage/05.webp" alt="" width="600" height="450" loading="lazy" decoding="async"></div>
+          <div class="collage-tile tile-6"><img src="./assets/images/collage/06.webp" alt="" width="600" height="450" loading="lazy" decoding="async"></div>
+          <div class="collage-tile tile-7"><img src="./assets/images/collage/07.webp" alt="" width="600" height="450" loading="lazy" decoding="async"></div>
+          <div class="collage-tile tile-8"><img src="./assets/images/collage/08.webp" alt="" width="600" height="450" loading="lazy" decoding="async"></div>
+        </div>
+      </div>
+    </section>
+    <section class="about" id="about" aria-labelledby="about-title">
+      <canvas id="about-canvas" aria-hidden="true"></canvas>
+      <div class="about-copy">
+        <h2 class="about-title" id="about-title"><span>ABOUT</span> <span>ME</span></h2>
+        <div class="about-bio-wrap">
+          <p class="about-bio">I'm Om Verma, an MCA student with a BCA background, passionate about building modern, interactive websites. I work with HTML, CSS, JavaScript, PHP and MySQL, and I love adding 3D and animation to make the web feel alive. I'm looking for opportunities to learn, grow and build real-world projects. Let's create something amazing together!</p>
+          <span class="about-heart" aria-hidden="true">♥</span>
+        </div>
+        <a class="btn-pill about-contact" href="#contact">Contact Me <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="services theme-light" id="services" aria-labelledby="services-title">
+      <div class="services-inner">
+        <h2 class="services-title" id="services-title">SERVICES</h2>
+        <ol class="service-list">
+          <li class="service-row">
+            <span class="service-number" aria-hidden="true"><span>01</span></span>
+            <div class="service-copy"><h3>Web Development</h3>
+            <p>Responsive websites built to work beautifully across screens.</p></div>
+          </li>
+          <li class="service-row">
+            <span class="service-number" aria-hidden="true"><span>02</span></span>
+            <div class="service-copy"><h3>Frontend &amp; 3D Web</h3>
+            <p>Interactive interfaces with 3D scenes and expressive motion.</p></div>
+          </li>
+          <li class="service-row">
+            <span class="service-number" aria-hidden="true"><span>03</span></span>
+            <div class="service-copy"><h3>PHP Backend Development</h3>
+            <p>PHP and MySQL features that bring websites to life.</p></div>
+          </li>
+          <li class="service-row">
+            <span class="service-number" aria-hidden="true"><span>04</span></span>
+            <div class="service-copy"><h3>UI/UX Design</h3>
+            <p>Thoughtful layouts and prototypes with clear, intuitive paths.</p></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="projects" id="projects" aria-labelledby="projects-title">
+      <div class="projects-inner">
+        <h2 class="projects-title" id="projects-title"><span>PROJECTS</span></h2>
+        <div class="project-stack"></div>
+        <template id="project-template">
+          <article class="project-card">
+            <div class="project-header">
+              <span class="project-number"></span>
+              <div class="project-copy"><h3 class="project-name"></h3><p class="project-tech"></p></div>
+              <div class="project-actions"></div>
+            </div>
+            <div class="project-images"><img alt="" loading="lazy" decoding="async"><img alt="" loading="lazy" decoding="async"></div>
+          </article>
+        </template>
+      </div>
+    </section>
+    <section class="testimonials" aria-labelledby="testimonials-title">
+      <div class="testimonials-heading">
+        <h2 id="testimonials-title">WHAT PEOPLE<br>SAY</h2>
+        <span class="testimonial-emoji" aria-hidden="true">😍</span>
+      </div>
+      <div class="testimonial-row" tabindex="0" aria-label="Testimonials, scroll horizontally">
+        <div class="testimonial-track"></div>
+      </div>
+      <div class="testimonial-row" aria-hidden="true">
+        <div class="testimonial-track reverse"></div>
+      </div>
+    </section>
+
+    <section class="contact theme-light" id="contact" aria-labelledby="contact-title">
+      <canvas id="contact-art" aria-hidden="true"></canvas>
+      <div class="contact-inner">
+        <div class="contact-copy">
+          <h2 id="contact-title">LET'S<br>GET IN<br>TOUCH</h2>
+          <a class="contact-email-link" data-setting="email" href="mailto:Omverma17122004@gmail.com">Omverma17122004@gmail.com</a>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <div class="contact-field">
+            <input id="contact-name" name="name" autocomplete="name" required maxlength="100" placeholder=" " aria-describedby="name-error">
+            <label for="contact-name">Full Name</label><small id="name-error"></small>
+          </div>
+          <div class="contact-field">
+            <input id="contact-email" name="email" type="email" autocomplete="email" required maxlength="254" placeholder=" " aria-describedby="email-error">
+            <label for="contact-email">Email</label><small id="email-error"></small>
+          </div>
+          <div class="contact-field">
+            <input id="contact-phone" name="phone" type="tel" autocomplete="tel" maxlength="30" placeholder=" " aria-describedby="phone-error">
+            <label for="contact-phone">Phone (optional)</label><small id="phone-error"></small>
+          </div>
+          <div class="contact-field">
+            <textarea id="contact-message" name="message" rows="3" required minlength="10" maxlength="5000" placeholder=" " aria-describedby="message-error"></textarea>
+            <label for="contact-message">Message</label><small id="message-error"></small>
+          </div>
+          <button class="contact-send" type="submit" disabled><span>SEND ↗</span></button>
+          <p id="contact-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer" id="footer">
+    <div class="footer-main">
+      <a class="footer-logo" href="#home" aria-label="Om Verma, back to top">OM<br>VERMA</a>
+      <div class="footer-columns">
+        <div class="footer-column">
+          <h2>SOCIAL</h2>
+          <!-- Add your profile URLs as href attributes. -->
+          <a data-setting="github" aria-disabled="true">GitHub</a>
+          <a data-setting="linkedin" aria-disabled="true">LinkedIn</a>
+          <a data-setting="instagram" aria-disabled="true">Instagram</a>
+        </div>
+        <div class="footer-column">
+          <h2>CONTACT</h2>
+          <a data-setting="email" href="mailto:Omverma17122004@gmail.com">Omverma17122004@gmail.com</a>
+          <span data-setting="phone">[MY PHONE]</span>
+          <span data-setting="city">[MY CITY]</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-actions">
+      <a class="resume-link" href="./assets/resume.pdf" download><span>DOWNLOAD RESUME</span></a>
+      <a class="back-to-top" href="#home" aria-label="Back to top">↑</a>
+    </div>
+    <div class="footer-pattern" aria-hidden="true">
+      <div class="pattern-track">
+        <div class="pattern-set">
+          <div class="pattern-tile"><div class="pattern-shape"><svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#cfe8ff"/><g fill="#ff4fa3"><circle cx="25" cy="25" r="20"/><circle cx="75" cy="25" r="20"/><circle cx="25" cy="75" r="20"/><circle cx="75" cy="75" r="20"/></g></svg></div></div>
+          <div class="pattern-tile"><div class="pattern-shape"><svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#fff"/><circle cx="50" cy="50" r="48" fill="#7b3ff2"/></svg></div></div>
+          <div class="pattern-tile"><div class="pattern-shape"><svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#cfe8ff"/><path d="M0 50a50 50 0 0 1 100 0Z" fill="#fff"/><path d="M0 50a50 50 0 0 0 100 0Z" fill="#7b3ff2"/></svg></div></div>
+          <div class="pattern-tile"><div class="pattern-shape"><svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#fff"/><path d="M0 0a100 100 0 0 1 100 100H0Z" fill="#cfe8ff"/></svg></div></div>
+          <div class="pattern-tile"><div class="pattern-shape"><svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#7b3ff2"/><path d="M0 0 100 0 0 100Z" fill="#cfe8ff"/><path d="M100 100 100 0 0 100Z" fill="#fff"/></svg></div></div>
+          <div class="pattern-tile"><div class="pattern-shape"><svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#fff"/><path d="M0 100a50 50 0 0 1 100 0Z" fill="#ffa62b"/></svg></div></div>
+          <div class="pattern-tile"><div class="pattern-shape"><svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#172151"/><path d="M0 22h48V0l52 50-52 50V78H0Z" fill="#fff"/></svg></div></div>
+          <div class="pattern-tile"><div class="pattern-shape"><svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#cfe8ff"/><circle cx="50" cy="50" r="34" fill="none" stroke="#ff4fa3" stroke-width="22"/></svg></div></div>
+          <div class="pattern-tile"><div class="pattern-shape"><svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#ffa62b"/><path d="M0 0h100v100Z" fill="#7b3ff2"/><circle cx="25" cy="25" r="18" fill="#fff"/></svg></div></div>
+        </div>
+        <div class="pattern-set pattern-duplicate">
+          <div class="pattern-tile"><div class="pattern-shape"><svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#cfe8ff"/><g fill="#ff4fa3"><circle cx="25" cy="25" r="20"/><circle cx="75" cy="25" r="20"/><circle cx="25" cy="75" r="20"/><circle cx="75" cy="75" r="20"/></g></svg></div></div>
+          <div class="pattern-tile"><div class="pattern-shape"><svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#fff"/><circle cx="50" cy="50" r="48" fill="#7b3ff2"/></svg></div></div>
+          <div class="pattern-tile"><div class="pattern-shape"><svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#cfe8ff"/><path d="M0 50a50 50 0 0 1 100 0Z" fill="#fff"/><path d="M0 50a50 50 0 0 0 100 0Z" fill="#7b3ff2"/></svg></div></div>
+          <div class="pattern-tile"><div class="pattern-shape"><svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#fff"/><path d="M0 0a100 100 0 0 1 100 100H0Z" fill="#cfe8ff"/></svg></div></div>
+          <div class="pattern-tile"><div class="pattern-shape"><svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#7b3ff2"/><path d="M0 0 100 0 0 100Z" fill="#cfe8ff"/><path d="M100 100 100 0 0 100Z" fill="#fff"/></svg></div></div>
+          <div class="pattern-tile"><div class="pattern-shape"><svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#fff"/><path d="M0 100a50 50 0 0 1 100 0Z" fill="#ffa62b"/></svg></div></div>
+          <div class="pattern-tile"><div class="pattern-shape"><svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#172151"/><path d="M0 22h48V0l52 50-52 50V78H0Z" fill="#fff"/></svg></div></div>
+          <div class="pattern-tile"><div class="pattern-shape"><svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#cfe8ff"/><circle cx="50" cy="50" r="34" fill="none" stroke="#ff4fa3" stroke-width="22"/></svg></div></div>
+          <div class="pattern-tile"><div class="pattern-shape"><svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#ffa62b"/><path d="M0 0h100v100Z" fill="#7b3ff2"/><circle cx="25" cy="25" r="18" fill="#fff"/></svg></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 Om Verma. All rights reserved.</div>
+  </footer>
+  <script type="module" src="./js/projects.js"></script>
+  <script src="./js/showcase.js" defer></script>
+  <script src="./js/contact.js" defer></script>
+  <script src="./js/settings.js" defer></script>
+  <script src="./js/navigation.js" defer></script>
+  <script src="./js/testimonials.js" defer></script>
+  <script src="./js/cursor.js" defer></script>
+  <script src="./js/preloader.js"></script>
+</body>
+</html>
+
+
+
